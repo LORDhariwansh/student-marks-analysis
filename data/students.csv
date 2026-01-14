@@ -1,0 +1,8 @@
+student_id,name,gender,class,math,science,english,attendance,study_hours
+101,Amit,M,10,78,85,74,92,3
+102,Neha,F,10,88,91,89,96,4
+103,Rahul,M,10,45,52,48,68,1
+104,Priya,F,10,92,95,94,98,5
+105,Karan,M,10,60,65,58,75,2
+106,Sneha,F,10,81,79,85,90,3
+107,Anil,M,10,55,60,57,80,2     
